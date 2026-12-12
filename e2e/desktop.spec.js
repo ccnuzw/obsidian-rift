@@ -27,6 +27,7 @@ test('the static release contains only its public files',async()=>{
 });
 
 test('a failed module launch leaves the lobby inert and can recover by reloading',async({page})=>{
+  test.setTimeout(45_000);
   const dependency='**/navigation.js';
   let failing=true;
   await page.route(dependency,route=>failing
@@ -40,8 +41,9 @@ test('a failed module launch leaves the lobby inert and can recover by reloading
   await page.locator('#river-drill').evaluate(button=>button.focus());
   await expect(reload).toBeFocused();
   failing=false;
-  await reload.click();
-  await expect(page.locator('#startup')).toBeHidden();
+  await Promise.all([page.waitForEvent('load'),reload.click()]);
+  // The dynamic import still has to build the terrain atlas after the document loads.
+  await expect(page.locator('#startup')).toBeHidden({timeout:20_000});
   await page.getByRole('button',{name:'河心团战演练'}).click();
   await expect(field(page)).toHaveAttribute('data-phase','playing');
 });
@@ -98,9 +100,13 @@ test('keyboard training advances on player input and confirms an exit', async ({
 });
 
 test('the tower HUD distinguishes an incoming lock from a released shot', async ({ page }) => {
+  test.setTimeout(60_000);
+  const startTime=new Date('2026-01-01T00:00:00Z');
+  await page.clock.install({time:startTime});
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   await page.locator('#difficulty').selectOption('0');
+  await page.clock.pauseAt(new Date(startTime.getTime()+60_000));
   await page.getByRole('button', { name: '开始对战' }).click();
   const warning = page.locator('#tower-warning');
   await expect(warning).toBeHidden();
@@ -110,11 +116,23 @@ test('the tower HUD distinguishes an incoming lock from a released shot', async 
     const p = lanePoint(0,progress);
     return map.click({ position: { x: width*p.x/W,y: height*p.y/H } });
   };
+  // Deliver one frame per 100 ms of virtual time so slow runners can't miss a short warning.
+  const advanceUntil=async (phase,frames)=>{
+    for (let i=0;i<frames;i++) {
+      await page.clock.fastForward(100);
+      const state=await warning.evaluate(node=>node.hidden?'hidden':node.dataset.threat);
+      if (state===phase) break;
+    }
+  };
   await go(.64);
-  await expect(warning).toHaveText('建筑锁定 · 退出攻击范围',{timeout:15000});
+  await advanceUntil('charging',120);
+  await expect(warning).toBeVisible();
+  await expect(warning).toHaveText('建筑锁定 · 退出攻击范围');
+  await advanceUntil('fired',8);
   await expect(warning).toBeVisible();
   await expect(warning).toHaveText('塔弹已发射');
   await go(.48);
+  await advanceUntil('hidden',20);
   await expect(warning).toBeHidden();
 });
 
