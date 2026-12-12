@@ -1,0 +1,36 @@
+const icons = {
+  crest:'<path d="M12 2 21 12 12 22 3 12Z M12 6 16 12 12 18 8 12Z M2 8l2-3 3-2m10 0 3 2 2 3M2 16l2 3 3 2m10 0 3-2 2-3"/>',
+  sword:'<path d="m3 21 5-5m-2-3 5 5m-3-3 9-11 4-1-1 4-10 10M4 20l-1-1"/>',
+  crossed:'<path d="m3 3 4 1 13 14m1-15-4 1L4 18m0-3 5 5m6-1 4-4m-2 3 4 3M7 18l-4 3"/>',
+  bow:'<path d="M5 3c12-2 18 4 16 16L5 3ZM3 21 17 7m-5 0h5v5M3 18v3h3"/>',
+  arrow:'<path d="m3 21 17-17m-8 0h8v8M3 15l1 5 5 1m0-13 3-3m4 12 3-3"/>',
+  spark:'<path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Zm8 1v4m-2-2h4M5 19v3m-1.5-1.5h3"/>',
+  slash:'<path d="M3 17c7 .3 13-4 16-12l2-3C20 14 14 20 5 22m.1-8 6-6m2.7-3 2-2M2 11l3-3"/>',
+  dash:'<path d="m11 4 9 8-9 8m-6-13 6 5-6 5m-5-7 3 2-3 2"/>',
+  burst:'<path d="m12 1 1.8 8 6.8-4.6L16 11l7.8 1-7.8 1 4.6 6.6-6.8-4.5L12 23l-1.8-7.9-6.8 4.5L8 13l-7.8-1L8 11 3.4 4.4l6.8 4.6L12 1Z"/>',
+  rain:'<path d="m5 21 12-12M10 21l8-8M3 16l8-8m3 1h4v4M9 3h4v4M4 6l3-3"/>',
+  orbit:'<ellipse cx="12" cy="12" rx="11" ry="5" transform="rotate(-42 12 12)"/><path d="m12 7 1.5 3.5L17 12l-3.5 1.5L12 17l-1.5-3.5L7 12l3.5-1.5Z"/>',
+  shield:'<path d="M12 2c3 2.1 6 3.2 9 4v5c0 5-4 8.5-9 11-5-2.5-9-6-9-11V6c3-.8 6-1.9 9-4Zm0 5v10m-4-5h8"/>',
+  helm:'<path d="M6 19 3 9l5-5 4-2 4 2 5 5-3 10-4 3v-7l3-3-5 1-5-1 3 3v7Z M12 3v6"/>',
+  flag:'<path d="M5 21V4m0 1h14l-3 4 3 4H5m3-9V2"/>',
+  pause:'<path d="M8 5v14m8-14v14"/>',
+  play:'<path d="m8 5 12 7-12 7Z"/>',
+  muted:'<path d="M3 9v6h4l5 4V5L7 9H3Zm13 0 5 6m0-6-5 6"/>',
+  sound:'<path d="M3 9v6h4l5 4V5L7 9H3Zm13-.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13"/>',
+  book:'<path d="M12 6c-4-3-7-2.5-10-2v15c4-.5 7-.5 10 2 3-2.5 6-2.5 10-2V4c-3-.5-6-1-10 2Zm0 0v15"/>',
+  map:'<path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/>',
+  heal:'<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"/>',
+  portal:'<path d="m12 2 8 10-8 10-8-10 8-10Zm0 5 4 5-4 5-4-5 4-5Z"/>',
+  keyboard:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.1m4 0h.1m4 0h.1m4 0h.1M6 13h.1m4 0h.1m4 0h.1m4 0h.1M8 16h8"/>',
+  chevron:'<path d="m9 5 7 7-7 7"/>',
+  target:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/>',
+  tower:'<path d="M7 3v4h3V3h4v4h3V3h3v7l-4 3 1 6h2v2H5v-2h2l1-6-4-3V3Z"/>',
+  crystal:'<path d="m12 2 7 8-3 10-4 2-4-2-3-10 7-8Zm0 0v20M5 10h14"/>',
+  bag:'<path d="M6 4h12l-3 5c3.8 2 6 5.1 6 8 0 3-2.6 4-9 4s-9-1-9-4c0-3 2.2-6 6-8L6 4Zm3 5h6m-3 4v5m-2.5-2.5h5"/>',
+  coin:'<circle cx="12" cy="12" r="9"/><path d="m12 7 4 5-4 5-4-5 4-5Z"/>',
+  close:'<path d="m5 5 14 14M19 5 5 19"/>',
+};
+
+export function icon(name) {
+  return `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${icons[name]}</svg>`;
+}

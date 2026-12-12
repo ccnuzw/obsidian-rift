@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none" role="img" aria-label="鎏金潮汐：雨后群山间的失落城塞，琥珀云光照亮残缺的天门，一枚翠玉悬浮在门心，玉河与薄雾延伸至远方">
+<defs>
+  <linearGradient id="sky" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#18303b"/><stop offset=".26" stop-color="#586064"/><stop offset=".49" stop-color="#ac9877"/><stop offset=".67" stop-color="#647f76"/><stop offset="1" stop-color="#173f47"/></linearGradient>
+  <radialGradient id="sunlight" cx="0" cy="0" r="1" gradientTransform="translate(1205 227) rotate(90) scale(397 572)" gradientUnits="userSpaceOnUse"><stop stop-color="#ffe0a1" stop-opacity=".84"/><stop offset=".32" stop-color="#e8b875" stop-opacity=".5"/><stop offset=".66" stop-color="#d8ac72" stop-opacity=".15"/><stop offset="1" stop-color="#ccaa7c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sun" x1="1190" y1="100" x2="1190" y2="377" gradientUnits="userSpaceOnUse"><stop stop-color="#f4dba6"/><stop offset=".7" stop-color="#f0c789" stop-opacity=".66"/><stop offset="1" stop-color="#c5ae80" stop-opacity="0"/></linearGradient>
+  <linearGradient id="cloudGold" x1="900" y1="120" x2="1230" y2="277" gradientUnits="userSpaceOnUse"><stop stop-color="#dba369"/><stop offset=".43" stop-color="#e6bc7b"/><stop offset="1" stop-color="#8b8874" stop-opacity=".3"/></linearGradient>
+  <linearGradient id="cloudShadow" x1="1040" y1="10" x2="1080" y2="248" gradientUnits="userSpaceOnUse"><stop stop-color="#1b323f"/><stop offset=".53" stop-color="#3d4b50"/><stop offset="1" stop-color="#8e8069"/></linearGradient>
+  <linearGradient id="far" x1="1065" y1="226" x2="1065" y2="613" gradientUnits="userSpaceOnUse"><stop stop-color="#6c7c7a"/><stop offset="1" stop-color="#96a48c"/></linearGradient>
+  <linearGradient id="mountain" x1="600" y1="336" x2="820" y2="686" gradientUnits="userSpaceOnUse"><stop stop-color="#355862"/><stop offset=".5" stop-color="#2f555b"/><stop offset="1" stop-color="#183e45"/></linearGradient>
+  <linearGradient id="water" x1="1148" y1="562" x2="867" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#adb48c"/><stop offset=".22" stop-color="#6c9c85"/><stop offset=".56" stop-color="#377b73"/><stop offset="1" stop-color="#173f4c"/></linearGradient>
+  <linearGradient id="reflection" x1="1160" y1="595" x2="1040" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#e4cd91" stop-opacity=".7"/><stop offset=".43" stop-color="#b7c9a0" stop-opacity=".28"/><stop offset="1" stop-color="#b7c9a0" stop-opacity="0"/></linearGradient>
+  <linearGradient id="stone" x1="1050" y1="235" x2="1300" y2="606" gradientUnits="userSpaceOnUse"><stop stop-color="#d2c89c"/><stop offset=".23" stop-color="#b5b38c"/><stop offset=".54" stop-color="#81977c"/><stop offset="1" stop-color="#436b60"/></linearGradient>
+  <linearGradient id="stoneSide" x1="1100" y1="264" x2="1337" y2="622" gradientUnits="userSpaceOnUse"><stop stop-color="#6d8570"/><stop offset=".45" stop-color="#486e61"/><stop offset="1" stop-color="#214a4a"/></linearGradient>
+  <linearGradient id="terrace" x1="1100" y1="566" x2="1320" y2="714" gradientUnits="userSpaceOnUse"><stop stop-color="#abb18a"/><stop offset=".48" stop-color="#69866b"/><stop offset="1" stop-color="#345d52"/></linearGradient>
+  <linearGradient id="bronze" x1="1095" y1="223" x2="1323" y2="569" gradientUnits="userSpaceOnUse"><stop stop-color="#e4cc8a"/><stop offset=".35" stop-color="#bca16a"/><stop offset=".72" stop-color="#7d946b"/><stop offset="1" stop-color="#556f58"/></linearGradient>
+  <linearGradient id="jade" x1="1202" y1="342" x2="1245" y2="478" gradientUnits="userSpaceOnUse"><stop stop-color="#d4e3b0"/><stop offset=".4" stop-color="#83bc9d"/><stop offset="1" stop-color="#357d73"/></linearGradient>
+  <radialGradient id="jadeLight"><stop stop-color="#c6e1af" stop-opacity=".35"/><stop offset=".38" stop-color="#91c6a0" stop-opacity=".12"/><stop offset="1" stop-color="#91c6a0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="mist" x1="1000" y1="478" x2="1000" y2="660" gradientUnits="userSpaceOnUse"><stop stop-color="#d3c59a" stop-opacity="0"/><stop offset=".47" stop-color="#c6c4a0" stop-opacity=".29"/><stop offset="1" stop-color="#b9c1a1" stop-opacity="0"/></linearGradient>
+  <linearGradient id="left" x1="0" y1="450" x2="1100" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#102832" stop-opacity=".94"/><stop offset=".39" stop-color="#102b34" stop-opacity=".77"/><stop offset=".72" stop-color="#14333b" stop-opacity=".28"/><stop offset="1" stop-color="#16363d" stop-opacity="0"/></linearGradient>
+  <linearGradient id="bottom" x1="800" y1="675" x2="800" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#0d2934" stop-opacity="0"/><stop offset="1" stop-color="#0b2633" stop-opacity=".83"/></linearGradient>
+  <filter id="mistBlur" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="11"/></filter>
+  <filter id="cloudBlur" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="pigment" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch" result="noise"/><feColorMatrix in="noise" type="saturate" values="0"/><feComponentTransfer result="grain"><feFuncA type="linear" slope=".065"/></feComponentTransfer><feBlend in="SourceGraphic" in2="grain" mode="soft-light"/></filter>
+  <path id="river" d="M1020 603c69-36 154-33 225-37 62-4 103-22 132-33-5 30-72 58-117 75-48 18-66 35-34 53 30 17 59 34 39 58-29 34-142 50-170 77-24 24 8 56 94 104H493c72-57 187-80 291-108 84-23 200-31 249-65 52-36 25-52-19-67-40-13-39-34 6-57Z"/>
+  <clipPath id="waterClip"><use href="#river"/></clipPath>
+  <g id="pine"><path d="M0-67c-3 14-10 22-18 29l11-2c-4 9-13 17-24 24l18-3c-5 9-15 17-28 24l30-5-7 12H17L11 0l28 6C26-2 18-9 13-17l17 3c-11-8-17-15-21-24l11 3C11-45 5-54 0-67Z" fill="currentColor"/><path d="M0-52 2 15" stroke="#b0b78c" stroke-opacity=".17" stroke-width="2"/></g>
+  <g id="roof"><path d="m-37 0 15-6L-2-26 17-9 35-4 45-7 36 5l-67 1-13-9Z" fill="#496f5c"/><path d="m-43-3 15 5 30-24L21-6l24-1M-31 6l67-1" stroke="#b4b381" stroke-width="1.5"/><path d="M-15-10 21 3M-7-18 29 2M1-22 35 1" stroke="#8d9a70" stroke-width="1"/></g>
+</defs>
+<g filter="url(#pigment)">
+  <path fill="url(#sky)" d="M0 0h1600v900H0z"/>
+  <path fill="url(#sunlight)" d="M485 0h1115v734H485z"/>
+  <circle cx="1194" cy="222" r="139" fill="url(#sun)"/>
+  <!-- A storm clearing in the west; amber edges belong to the cloud, not a glow outline. -->
+  <path d="M469 0h1131v116c-71-22-123-18-181-10-62 10-101 8-140-3-39-11-71-12-109 1-34 12-67 11-91-2-29-16-48-16-87-2-45 16-87 8-122-8-42-19-76-17-115-3-65 24-114 17-171-5Z" fill="#253b45"/>
+  <path d="M492 79c48-17 86-13 120 4 40 21 74 19 114 4 37-14 65-11 94 5 39 21 66 20 98 6 31-14 58-16 85-3 28 14 57 17 95 3 45-17 81-10 118 5 42 17 79 17 128 4 61-17 114-14 156 3v45c-40 3-77-5-104-12-49-13-79-11-121 4-39 15-75 11-108-6-32-15-62-16-98-5-43 13-68 7-95-6-34-17-61-19-97-6-47 16-79 11-112-9-36-21-69-20-103-7-57 20-109 15-170-6Z" fill="url(#cloudGold)"/>
+  <path d="M444 47c63-12 95-8 135 13 44 24 80 22 126 5 41-16 71-13 106 7 32 19 60 24 101 6 35-15 68-17 98-2 36 18 65 19 103 4 48-19 87-13 132 7 38 17 72 18 121 6 53-13 100-16 152-3l82-5V0H444Z" fill="url(#cloudShadow)"/>
+  <path d="M644 115c53 15 89 8 118-1 37-11 64-4 87 9 41 24 77 25 114 11 35-13 62-10 92 5 39 20 73 18 114 6 47-14 74-10 107 3 48 20 87 15 127 3 64-18 117-10 160 5" stroke="#f0ca8a" stroke-opacity=".48" stroke-width="3" stroke-linecap="round" filter="url(#cloudBlur)"/>
+  <path d="M797 174c38-11 62-7 88 3 31 12 61 13 96 4 43-12 76-12 119-2 51 11 84 7 131-4 50-12 99-7 141 5 40 12 78 14 127 5l101-9v30c-56 17-102 23-147 12-45-11-86-13-129-2-48 13-84 13-126 0-43-13-77-14-118-3-39 10-71 7-101-6-28-12-51-15-83-7Z" fill="#c6aa7c" opacity=".3"/>
+  <path d="M641 238c67-15 117-11 165 2 58 16 105 18 164 4 70-16 126-15 182 0 69 19 127 19 201 0 84-22 164-16 247-1" stroke="#ecd09a" stroke-opacity=".22" stroke-width="9" filter="url(#cloudBlur)"/>
+  <path d="m0 383 56-21 40-59 29 14 46-67 22 15 37-30 35 19 51-67 28 24 30-5 61 83 28-22 45 48 38-69 24 19 38-33 43 46 28-13 41 70 43-42 29 16 38-58 34 19 34-71 32 32 35-5 48 63 36-30 41 58 35-26 40 27 47-52 35 15 41-68 22 14 36-44 31 36 30-7 51 57 38-22 45 62 51-39 38 26 39-20 39 52v276H0Z" fill="url(#far)"/>
+  <path d="m226 272 39-12 51-67-14 48-18 16-11 37-22-15-24 18Zm401 29 29-11 39-58 15 15-23 41-3 32-27-17-17 21Zm389-30 22-27 41 55-22-10-13-21-6 31Zm235 21 35-64 17 18-22 35-9 33-10-16-25 21Z" fill="#d1c29c" opacity=".28"/>
+  <path d="M0 426c54-25 75-44 103-51l47-47 35 31 24-12 62 64 42-23 53 61 43-18 66 52 33-13 59 46 44-13 52 33 56-12 47 23 54-20 42 11 36-34 34 15 46-44 49 17 28-32 46 17 43-43 33 19 46-26 49 34 28-25 49 37 43-7 52 31 46-31 40 26 54-43 45 29 41-19 57 43V695H0Z" fill="#5c7d76"/>
+  <path d="M0 492c66-18 108-43 148-65l65-79 24 19 25-13 54 75 34-15 48 62 29-17 52 61 49 16 52 40 43 1 56 40 46-7 59 33 46-3 62 39-93 82H0Z" fill="url(#mountain)"/>
+  <path d="m204 367 28 24 30-24 45 61-32-15-16-20-26 23-30-13-42 47-29 13 40-47Zm153 65 40 47-24-9-17-22-28 14-36-7Zm113 80 35 29 39 3 36 35-28-12-28-8-32-23-37-8Z" fill="#89a08a" opacity=".27"/>
+  <path d="M0 552c91-35 178-23 244 10 59 30 113 38 172 31 78-9 147 2 209 29 86 36 146 38 246 20 82-15 136-13 219 3l-39 116H0Z" fill="#1f4b4c"/>
+  <path d="M423 553c101-9 178 6 254 31 85 27 159 29 240 4 82-25 154-36 243-25 83 10 158 6 241-10 73-14 136-9 199 5v62c-79-15-144-11-222 2-89 15-151 11-229 0-89-12-152-8-243 17-96 27-177 26-272-3-82-25-133-28-211-22Z" fill="url(#mist)" filter="url(#mistBlur)"/>
+  <use href="#river" fill="url(#water)"/>
+  <g clip-path="url(#waterClip)">
+    <path d="m1218 575-27 63 34 13-73 19 48 13-39 16 40 18-125 15 40 14-73 21 72 15-103 19-40 99h-48l57-97-18-18 84-17-45-17 83-19-32-14 88-16-22-14 75-20-39-18 59-18-30-12 18-54Z" fill="url(#reflection)"/>
+    <path d="m1100 613 25 6-11 15 29 4-6 20-33-9 4-16-21-5Zm199-36-8 21 13 8-42 14 2 13-35 6 6-12 28-16-7-12 25-12Zm-97 98-41 12-13-8 22-7Zm-94 69-45 14 6 10 64-19Z" fill="#315f5959"/>
+    <path d="M1056 615c72-20 123-18 172-22m-216 41 45-3m49 8 61-5m-57 21 70-4m-35 20 60 1m-38 18 53-2m-183 5 52-4m-67 20 66-2m43-2 69-4m-82 23 78-5m-204 25 107-7m-151 24 84-3m-131 23 133-7m56-5 62-3m-237 33 112-5m-182 26 160-9m-83 29 165-7m-272 27 157-6m-260 35 229-11" stroke="#cee0b2" stroke-opacity=".36" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="m1152 611 16-3m23-6 28-3m-137 31 16-1m37 29 35-2m-81 53 29-2m-45 47 52-3m-153 49 43-3m-41 36 65-4m-165 28 54-2" stroke="#e5d49c" stroke-opacity=".53" stroke-width="1.8"/>
+    <path d="M783 811c80-29 156-23 228-48m-64 57c62-25 145-32 200-57M660 882c73-31 137-29 180-43" stroke="#b0d0b0" stroke-opacity=".14" stroke-width="4"/>
+  </g>
+  <!-- Low shelves reveal the rain-polished river geology. -->
+  <path d="m0 621 69-12 39 13 55-8 56 37 49-3 51 33 58 8 46 26 58 1 53 22 49-2 58 27 46 3 48 30 34 9-32 18-63 10-44 20-72 9-39 24-64 14-51 34-76 11-54 25H0Z" fill="#163f40"/>
+  <path d="m195 649 42 18 37-7 40 28 55 7 42 29 50 2 51 18-55-4-39 6-29-17-46-5-34-22-35-4-39-20-44 2-32-14Zm336 107 47 17 45-3 47 25 49 11-46 4-35-17-44-6-43-14-31-1Z" fill="#5c8066"/>
+  <path d="m418 753 40 9 44-3 34 15 51 6-38 8-49-12-44 1-42-13Zm198 47 44 5 31 16-50-6-34 3-29-9Z" fill="#a0ac7c" opacity=".56"/>
+  <path d="m1600 532-70 14-32 21-46 5-54 34-61 13-46 29 35 19 29 26-16 17-64 21-49 38-22 47 35 84h461Z" fill="#214f47"/>
+  <path d="m1600 566-62-4-45 28-48 5-47 34-62 17 32 23 55-4 54-25 64-12 59-31Z" fill="#537b60"/>
+  <path d="m1372 661 52 1 58-27 69-14 49-21m-299 134 47-20 35-4 32-21 62-6" stroke="#afba87" stroke-opacity=".49" stroke-width="2.5"/>
+  <path d="m1354 701 41-2 34-22 47-4-33 15-25 22-45 9Zm-52 64 29-18 26-6-16 17-31 15-20 27Z" fill="#7d9b70"/>
+  <!-- Processional bridge, each broken span follows the old river approach. -->
+  <path d="m847 613 165-34 61 14-177 36Z" fill="#a9b18c"/>
+  <path d="m853 624 160-32 54 10-8 17-24 2-4 34-15 1-2-33-28 6-5 30-17 3-2-29-26 6-4 29-15 1-3-25-27 2-4 18-12-4-3-18Z" fill="#3a6555"/>
+  <path d="m850 611 161-35 59 15m-214 30 157-32m-109 20 1-15m31 7 1-15m33 7 2-15m32 7 1-15m31 17 2-13" stroke="#d3c393" stroke-opacity=".75" stroke-width="1.8"/>
+  <!-- Terraced celestial observatory: pale capstones, petrol-blue fractured faces. -->
+  <path d="m981 616 126-51 185-2 135 50 38 45-42 49-175 29-166-27-121-47Z" fill="#244c48"/>
+  <path d="m983 614 125-46 183 1 132 44-48 38-161 28-164-28-79-21Z" fill="url(#terrace)"/>
+  <path d="m972 630 80 25 164 28 163-27 53-39-6 27-53 32-160 28-166-29-72-26Z" fill="#3d6755"/>
+  <path d="m1003 654 47 17 164 29 164-29 42-25-4 18-40 26-162 29-166-29-54-21Z" fill="#829772"/>
+  <path d="m1051 691 164 27 161-29-2 16-159 29-162-27Z" fill="#345b4d"/>
+  <path d="m1015 612 93-31 179 1 100 34-26 22-144 25-161-25Z" fill="#789577" stroke="#bdba8b" stroke-opacity=".68" stroke-width="1.4"/>
+  <path d="m1064 606 80-21 111 2 78 25-26 22-93 16-111-19Z" fill="#4b7a64" stroke="#d5c58d" stroke-opacity=".6" stroke-width="1.3"/>
+  <ellipse cx="1208" cy="613" rx="75" ry="24" fill="#2a665c" stroke="#bfc69a" stroke-opacity=".7" stroke-width="1.5"/>
+  <ellipse cx="1208" cy="613" rx="51" ry="14" stroke="#9bc29c" stroke-opacity=".6"/>
+  <path d="m1212 599-7 13 7 12 6-12Zm-168 54v17m29-8v19m31-12v18m32-13v19m34-13v20m35-13v20m35-24v20m35-25v20m35-26v20m31-26v20m29-28v19m27-32v18m-220 43v14m36-7v15m37-9v16m39-21v15m37-23v15m38-23v14" stroke="#294d45" stroke-width="1.5"/>
+  <path d="m1091 657 8 1 1 10-9-1Zm71 12 8 1v10l-8-1Zm120-8 8-2v11l-8 2Zm56-10 8-2v9l-8 2Z" fill="#d1c28b" opacity=".53"/>
+  <!-- The broken gate has an illuminated outer edge and a deep, substantial inner face. -->
+  <path d="m1060 606-23-174c-11-92 13-164 71-208 67-52 149-57 221-17l43 31-39 49-32-22c-52-27-105-18-140 17-34 33-46 80-40 141l18 165Z" fill="url(#stoneSide)" stroke="#234d48" stroke-width="2"/>
+  <path d="m1046 599-21-168c-10-91 14-163 72-207 65-49 149-54 220-15l45 31-31 42-35-24c-51-28-108-18-145 18-36 36-49 84-42 147l17 161Z" fill="url(#stone)" stroke="#d5cca0" stroke-opacity=".75" stroke-width="1.6"/>
+  <path d="m1047 591-18-163c-8-88 17-158 72-198 57-42 118-49 179-28-56-11-112 0-160 37-50 39-70 106-62 185l16 161Z" fill="#e0d1a4" opacity=".35"/>
+  <path d="m1108 581-16-163c-6-68 8-120 49-159 43-39 109-48 164-17l30 20-10 14-29-21c-50-26-105-16-140 20-37 37-50 84-42 148l17 163Z" fill="#3f6c5c"/>
+  <path d="M1061 577 1044 426c-10-83 10-150 62-190 63-47 137-50 204-14l29 20" stroke="url(#bronze)" stroke-width="4"/>
+  <path d="M1070 575 1053 423c-8-80 10-139 59-178 59-46 132-47 193-14l25 17" stroke="#d8c58d" stroke-opacity=".55" stroke-width="1.1"/>
+  <path d="m1368 341 15 13-8 22 12 48-2 53 17 112-47 22-24-28 1-106-8-58-17-39 13-27 17 4 14-22 7 8Z" fill="url(#stoneSide)" stroke="#284f47" stroke-width="2"/>
+  <path d="m1355 337 16 15-9 23 12 50-3 53 16 108-34 14-19-23 1-103-9-56-17-38 13-27 15 5 13-23Z" fill="url(#stone)" stroke="#c6c497" stroke-opacity=".66" stroke-width="1.5"/>
+  <path d="m1354 375 10 51-4 53 13 108-17 6-11-115 4-48-10-48Z" fill="#345e53"/>
+  <path d="m1308 380 14-27 15 5 13-23 5 2 16 15-9 23-8-4-15 10-10-7-9 12Z" fill="#d7c69a"/>
+  <path d="m1325 277 13-21 24-16 13 13-15 16-3 22-17-3-9 10-14-8Z" fill="#b5b590" stroke="#dfd0a0" stroke-width="1.3"/>
+  <path d="m1341 279 18-11-3 23-16-3-9 10-4-8Z" fill="#526f5d"/>
+  <path d="m1389 306 10-5 12 18-6 16-18-6 4-11Z" fill="#a6ad89" stroke="#d8c897" stroke-width="1.2"/>
+  <!-- Block joints, mineral scars and deliberately incomplete celestial carvings. -->
+  <path d="m1030 460 71-7m-67 36 70-8m-67 35 69-8m-67 35 69-9m-67 35 70-9m-80-144 71-2m-72-28 72 1m-69-31 73 7m-65-38 69 15m-55-44 63 25m-42-51 54 37m-25-57 42 49m-2-67 24 60m27-73 4 63m39-58-9 60m49-45-26 56m-272 157 1 20m3 35 2 19m3 35 2 19m-5-167 1 18m9-72-4 20m17-64-7 18m31-53-12 16m48-38-16 15m61-25-10 18m177 147-48 9m54 20-48 7m51 21-48 4m49 25-46 3m52 27-50 2m55 29-51 2m52 28-45 3m-20-161 3 16m16 40v20m-9 35 2 19m14 34 2 18" stroke="#365b4d" stroke-opacity=".75" stroke-width="1.7"/>
+  <path d="m1041 394 13-11 10 7-4 18 13 11m-27 71 11-6 10 14-4 22 12 8m-17 38 9 11-1 24m18-276 18 5 2 13-11 13m43-80 15 8-2 17m69-42 8 11-4 16m121 145 10 4-2 18 11 17m-15 74 9-8 6 17-4 24m8 24-7 12 11 18" stroke="#d7d2a0" stroke-opacity=".49" stroke-width="1.4"/>
+  <path d="M1068 403c-15-21-9-43 8-48 17-6 27 11 14 20-11 8-23-1-17-10m5-31c-8-17 1-33 16-33m6-20c7-18 28-21 37-8 9 12-5 23-13 16m37-42c17-13 31-5 34 8m16-13c23-9 42 8 34 21m-145 187c-11-11-8-24 4-26m244-16c10-15 3-28-9-29" stroke="url(#bronze)" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="m1036 576 73-9 15 15-6 27-78 12-16-18Zm292 5 49-7 24 17-3 22-66 12-16-23Z" fill="#7e9271" stroke="#c1bc89" stroke-opacity=".75" stroke-width="1.5"/>
+  <path d="m1030 595 87-12m213 18 65-10" stroke="#d5c38a" stroke-width="2"/>
+  <path d="m1027 411 8-28 15-7 7 13-9 34-4 31-12 6Zm16 85 12-13 9 13-4 34-13 8-3 25-9 2Zm47-240 9-13 15 7-2 17-15 10Zm274 228 9-12 4 27-7 20 6 18-11 12-4-28Z" fill="#4e8462"/>
+  <path d="m1042 469 5-19 8-7-2 24-7 13m26 73 4-23 6 13-4 20m263-154 4-18 6 16-3 13" stroke="#a4b77d" stroke-width="2"/>
+  <!-- Suspended jade, with an incomplete astronomical bronze orbit. -->
+  <ellipse cx="1223" cy="411" rx="131" ry="155" fill="url(#jadeLight)"/>
+  <path d="M1197 336c-48 25-68 79-39 120m92-110c42 28 52 70 28 106" stroke="url(#bronze)" stroke-width="2"/>
+  <ellipse cx="1225" cy="416" rx="66" ry="18" stroke="#dbc58e" stroke-opacity=".76" stroke-width="1.6" transform="rotate(-24 1225 416)"/>
+  <path d="m1223 340 34 64-27 85-43-72Z" fill="url(#jade)" stroke="#dce1b0" stroke-width="1.8"/>
+  <path d="m1223 344-6 63 13 77-37-67Z" fill="#c9dfad"/>
+  <path d="m1225 348 26 57-21 76 5-70Z" fill="#38897b"/>
+  <path d="m1222 354-4 53 16 4-5-27Z" fill="#e0e7bb" opacity=".74"/>
+  <path d="m1180 378-12-10-10 17 9 14Zm95 59 16-9 5 16-13 15Zm-67 68 10 13-6 14-13-9Z" fill="#8eb697" stroke="#c7cea2" stroke-width="1.2"/>
+  <path d="m1220 316 3-14 5 15m0 196 3 19 5-17" stroke="#e5d4a0" stroke-opacity=".75" stroke-width="1.2"/>
+  <path d="M1166 424c11 5 20 5 31 1m51-10c11-5 20-10 27-16" stroke="#f0ddb0" stroke-opacity=".8" stroke-width="1.6"/>
+  <!-- The eastern citadel recedes into haze; upturned copper eaves, not gothic spires. -->
+  <path d="m1412 527 35-15 36 9 4 80-68 15Z" fill="#315e50"/>
+  <path d="m1422 524 1-53 43 5 6 48-22 11Z" fill="#6b896b"/>
+  <use href="#roof" transform="translate(1446 473) scale(1.06)"/>
+  <path d="m1447 446-2-28 7 4-1 24" stroke="#c7bd83" stroke-width="1.5"/>
+  <path d="m1450 422 20 4-17 8Z" fill="#bda270"/>
+  <path d="m1500 504 38-17 42 13 5 109-81 3Z" fill="#335f50"/>
+  <path d="m1510 496 4-59 46 5 6 60-27 7Z" fill="#6d8a68"/>
+  <use href="#roof" transform="translate(1538 439) scale(1.22)"/>
+  <path d="m1536 410 2-36 4 6v30" stroke="#c5bd86" stroke-width="1.5"/>
+  <path d="m1393 566 106-29 7 12-111 30Z" fill="#a3ad7e"/>
+  <path d="m1396 579 107-28-1 24-14 4-1-14-14 4v18l-15 4-2-18-17 5-2 18-15 4-2-17-17 5-1 15-8 3Z" fill="#2d594a"/>
+  <path d="m1478 571 122-24v21l-120 26Z" fill="#7b956e"/>
+  <path d="m1490 585 7-1 1 13-8 2Zm30-7 8-2v13l-8 2Zm30-6 8-2v13l-8 2Zm29-5 8-2v13l-8 2Z" fill="#244f43"/>
+  <path d="m1429 485 1 24m17-21 1 24m76-61 1 32m17-29 1 32m-122 51v16m25-24 1 16m87-28v16m22-21v16" stroke="#c5c295" stroke-opacity=".62" stroke-width="1.5"/>
+  <path d="m1410 614 86-18 104 17v27l-105-27-81 19Z" fill="#426b52"/>
+  <path d="m1409 614 87-20 104 19m-95-6-2 17m33-10-1 16m35-9-1 17" stroke="#a9b07c" stroke-opacity=".66" stroke-width="1.8"/>
+  <!-- Thin waterfall ribbons and mist tie the monument into the landscape. -->
+  <path d="M1271 704c-1 15-9 28-23 42m137-65c-5 17-16 24-22 41m-280-16c4 10 7 19 2 27" stroke="#b9d2aa" stroke-opacity=".51" stroke-width="2"/>
+  <path d="M1193 763c70-19 113-20 169-15 45 4 99 0 153-12l85 2v34c-59-4-118 6-168 8-71 4-111-4-166 1-36 3-56 8-86 7Z" fill="#b2c4a4" opacity=".12" filter="url(#mistBlur)"/>
+  <g color="#2d5b4b"><use href="#pine" transform="translate(883 603) scale(.65)"/><use href="#pine" transform="translate(923 592) scale(.8)"/><use href="#pine" transform="translate(958 591) scale(.55)"/><use href="#pine" transform="translate(1595 521) scale(1.2)"/></g>
+  <g color="#163f39"><use href="#pine" transform="translate(497 673) scale(1.3)"/><use href="#pine" transform="translate(555 701) scale(1.1)"/><use href="#pine" transform="translate(603 712) scale(.9)"/><use href="#pine" transform="translate(662 746) scale(.75)"/><use href="#pine" transform="translate(1455 714) scale(1.2)"/><use href="#pine" transform="translate(1510 722) scale(1.7)"/><use href="#pine" transform="translate(1580 744) scale(2.1)"/></g>
+  <path d="m0 759 81-20 62 25 58-6 75 41 52-1 68 31 49 7 35 27-26 37H0Zm1600-2-69 7-48 33-47-1-49 41-61 17-9 46h283Z" fill="#0d3035"/>
+  <g color="#0d3033"><use href="#pine" transform="translate(64 766) scale(2.7)"/><use href="#pine" transform="translate(155 793) scale(2.1)"/><use href="#pine" transform="translate(247 823) scale(2.6)"/><use href="#pine" transform="translate(346 865) scale(1.7)"/><use href="#pine" transform="translate(1390 858) scale(1.4)"/><use href="#pine" transform="translate(1465 834) scale(2)"/><use href="#pine" transform="translate(1552 816) scale(2.7)"/></g>
+  <path d="m742 850 30-5 31-16 37-3-29 17-39 8-26 8Zm97 33 47-10 55 4-34 10-62 4Zm468-47 23-39 22-10-10 28-20 15-8 20Z" fill="#78946e" opacity=".56"/>
+  <path d="m683 862 3-33 8 27m-4-15 16-25-7 39m-4-9-14-16m628-4 4-26 9 23m-4-10 14-23-6 34" stroke="#a6ad7d" stroke-opacity=".6" stroke-width="1.4"/>
+  <path d="m846 329 10-3 12 4m39-31 10-2 11 4m488-55 8-3 9 3m19-3 7-2 8 3" stroke="#4a5d5d" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#e8d8a5" opacity=".6"><circle cx="1151" cy="315" r="1.2"/><circle cx="1291" cy="340" r="1"/><circle cx="1184" cy="480" r="1.1"/><circle cx="1301" cy="486" r="1.2"/><circle cx="1260" cy="304" r=".9"/><circle cx="1143" cy="449" r=".9"/></g>
+  <path fill="url(#left)" d="M0 0h1100v900H0z"/>
+  <path fill="url(#bottom)" d="M0 675h1600v225H0z"/>
+</g>
+</svg>

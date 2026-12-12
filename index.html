@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1719">
+<title>曜石峡谷 · 镜渊纪元</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1 22 12 12 23 2 12Z' fill='%23d1a975'/%3E%3Cpath d='M12 5 17 12 12 19 7 12Z' fill='%230b1719'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./edition.css">
+<script defer src="./boot.js"></script>
+</head>
+<body>
+<header class="masthead" id="masthead">
+  <div class="mast-inner">
+    <a class="brand" href="./" aria-label="曜石峡谷首页"><span data-icon="crest"></span><span>曜石峡谷<small>OBSIDIAN RIFT</small></span></a>
+    <div class="mast-actions" id="mast-actions" inert><button class="quiet" id="guide"><span data-icon="book"></span>玩法指南</button><button class="quiet" id="settings"><span data-icon="helm"></span>设置</button></div>
+  </div>
+</header>
+<main>
+  <div class="startup" id="startup">
+    <p role="status">正在准备战场。若无法进入，请重新加载。</p>
+    <a class="outline-button" href="./">重新加载</a>
+    <noscript><p>需要启用 JavaScript 才能开战。</p></noscript>
+  </div>
+  <section id="lobby" aria-labelledby="season-title" inert>
+    <div class="season">
+      <div class="season-copy"><p class="chapter"><span></span> 镜水峡谷 · 赛季 01</p><h1 id="season-title">镜渊纪元</h1><p class="season-line">双岸烽火再燃，沉睡的守卫正在醒来。</p><div class="season-actions"><a class="season-link" href="#roster-heading">选择出战英雄 <span data-icon="chevron"></span></a><a class="season-link secondary" href="#start">前往开战 <span data-icon="chevron"></span></a></div></div>
+      <div class="season-mark" aria-hidden="true"><span>鎏金</span><span>潮汐</span></div>
+    </div>
+    <div class="lobby-board">
+      <section class="roster" aria-labelledby="roster-heading">
+        <div class="section-heading"><div><h2 id="roster-heading">选择你的英雄</h2><p>五种定位，五套技能。用擅长的方式打开战局。</p></div><span class="subtle tag">苍蓝阵营</span></div>
+        <article class="dossier" id="dossier"><div class="dossier-bio"><p class="chapter" id="pick-title"></p><h3 id="pick-name" aria-live="polite"></h3><span class="tag" id="pick-role"></span><p id="pick-note"></p><div class="ratings" id="ratings"></div></div><img class="dossier-art" id="dossier-art" alt=""><div id="pick-skills" class="pick-skills"></div></article>
+        <div class="hero-options" id="hero-options" role="group" aria-label="选择英雄"></div>
+      </section>
+      <aside class="operations" aria-labelledby="brief-title">
+        <div class="section-heading"><div><h2 id="brief-title">出征简报</h2><p>推塔、夺取守卫、击破水晶</p></div><span class="tag subtle">3v3 人机</span></div>
+        <canvas id="atlas" width="480" height="320" role="img" aria-label="双路战场全图，镜渊守卫位于地图中央"></canvas>
+        <div class="atlas-caption"><b>镜水峡谷</b><span>两条分路 · 三处野区目标</span></div>
+        <p class="brief-copy">选一路跟兵线推进。也可转战河心，争夺为全队提供增益的镜渊守卫。</p>
+        <label class="difficulty" for="difficulty"><span>AI 难度</span><select id="difficulty"><option value="0">演练</option><option value="1" selected>标准</option><option value="2">高手</option></select></label>
+        <p id="difficulty-note" class="difficulty-note"></p>
+        <button class="gold-button start" id="start"><span data-icon="crossed"></span> 开始对战 <span class="arrow" data-icon="chevron"></span></button>
+        <button class="outline-button practice" id="training"><span data-icon="target"></span> 新手演练</button>
+        <button class="outline-button practice river-drill" id="river-drill" type="button" aria-describedby="river-brief"><span data-icon="crystal"></span> 河心团战演练</button>
+        <p class="river-brief" id="river-brief">开场可换装走位，75 秒内抢下镜渊守卫。</p>
+        <button class="outline-button practice" id="open-replay" type="button"><span data-icon="play"></span> 战斗回放</button>
+      </aside>
+    </div>
+  </section>
+  <section id="arena" class="arena" hidden aria-label="对战界面">
+    <div class="field" id="field">
+      <canvas id="battle" role="img" tabindex="-1" aria-label="镜水峡谷实时战场"></canvas>
+      <div class="battle-top" aria-label="比分与时间"><div class="team blue"><span data-icon="flag"></span><span>苍蓝</span><b id="blue-score">0</b></div><div class="match-mid"><b id="clock">00:00</b><span id="phase-label">对战进行中</span></div><div class="team red"><b id="red-score">0</b><span>赤焰</span><span data-icon="flag"></span></div></div>
+      <div class="battle-tools"><button class="square" id="battle-shop" aria-label="装备商店 (P)"><span data-icon="bag"></span></button><button class="square" id="board" aria-label="对局详情 (T)"><span data-icon="flag"></span></button><button class="square" id="pause" aria-label="暂停对战 (Esc)"><span data-icon="pause"></span></button></div>
+      <div class="map-stack">
+        <div class="map-panel"><div><span data-icon="map"></span> 战术地图</div><canvas id="minimap" width="304" height="203" role="img" aria-label="实时战术地图，暗区不可见" aria-describedby="scout-status"></canvas><small id="objective-brief"></small><small id="vanguard-status" hidden></small><small id="scout-status" class="scout-status"></small></div>
+        <div class="tutorial" id="tutorial" hidden><div id="tutorial-count"></div><b id="tutorial-goal"></b><small id="tutorial-tip"></small></div>
+      </div>
+      <button id="tactics" class="orders-button" type="button" aria-label="队伍指令 (G)"><span data-icon="flag"></span><span>队伍指令</span></button>
+      <div class="feed" id="feed" aria-hidden="true"></div>
+      <div class="toast" id="toast" role="status" hidden></div>
+      <div id="objective-banner" class="objective-banner" hidden><span data-icon="crystal"></span><b></b></div>
+      <div class="life-state" id="life-state" role="status" hidden></div>
+      <div class="tower-warning" id="tower-warning" role="status" hidden><span data-icon="tower"></span><b></b></div>
+      <div class="joystick" id="joystick" aria-hidden="true"><span></span></div>
+      <div id="aim-cancel" class="aim-cancel" hidden aria-hidden="true"><span data-icon="close"></span><b>拖到此处取消</b></div>
+      <div id="hud" class="hud">
+        <div class="player-hud"><div id="portrait" class="portrait"><img alt=""><b id="level">1</b></div><div class="vitals"><div><strong id="hero-name"></strong><small id="hp-label"></small></div><div id="health" class="meter hp" role="progressbar" aria-label="生命值" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i></div><div class="meter xp" title="经验"><i id="xp"></i></div><div class="hud-stats"><span id="gold"></span><span id="kda"></span></div></div></div>
+        <button id="loadout" class="loadout" type="button" aria-label="装备栏，打开商店"></button>
+        <div class="command"><div class="skills" id="skills" aria-label="战斗技能"></div><div class="aux"><button class="ability side-ability" id="potion" type="button" aria-label="恢复 (F)"><span data-icon="heal"></span><kbd>F</kbd><span class="cool"></span></button><button class="ability side-ability" id="recall" type="button" aria-label="回城 (B)"><span data-icon="portal"></span><kbd>B</kbd><span class="cool"></span></button><button class="ability basic" id="attack" type="button" aria-label="普通攻击 (空格)"><span data-icon="crossed"></span><kbd>空格</kbd></button></div></div>
+        <div class="focus-strip" id="focus-strip" hidden>
+          <div class="focus-readout"><span id="focus-label" role="status"></span><span id="focus-status"></span><kbd title="C 切换，X 解除">C / X</kbd></div>
+          <div class="focus-slots" role="group" aria-label="可锁定的敌方英雄">
+            <button type="button" aria-pressed="false" hidden><img alt=""><span></span></button>
+            <button type="button" aria-pressed="false" hidden><img alt=""><span></span></button>
+            <button type="button" aria-pressed="false" hidden><img alt=""><span></span></button>
+          </div>
+        </div>
+      </div>
+      <div class="field-state" id="field-state" hidden>
+        <div class="state-card"><span id="state-icon" data-icon="crest"></span><p class="chapter" id="state-label"></p><h2 id="state-title"></h2><p id="state-info"></p><div id="state-stats" class="state-stats"></div><div class="state-actions"><button class="gold-button" id="state-action"></button><button class="outline-button" id="state-secondary"></button></div><button class="text-button recap-button" id="state-recap" type="button" hidden>查看对局复盘</button><button class="text-button recap-button" id="drill-restart" type="button" hidden>重开演练</button>
+          <button class="text-button recap-button" id="state-replay" type="button" hidden>回放本局</button>
+          <p id="state-replay-limit" hidden>本局超出回放记录上限。</p>
+        </div>
+      </div>
+    </div>
+    <div class="control-strip"><span data-icon="keyboard"></span><div class="keyboard-line"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动</span><span><kbd>空格</kbd> 普攻</span><span><kbd>Q</kbd><kbd>E</kbd><kbd>R</kbd> 技能</span><span><kbd>F</kbd> 恢复</span><span><kbd>B</kbd> 回城</span><span><kbd>P</kbd> 商店</span></div><div class="touch-line">用摇杆移动 · 拖动技能瞄准</div><button id="perf-recording" class="perf-recording" type="button" hidden>结束采样</button><button class="text-button" id="arena-settings">设置</button></div>
+  </section>
+  <section id="replay-view" class="replay-view" aria-labelledby="replay-heading" hidden>
+    <header class="replay-header">
+      <div><h1 id="replay-heading">战斗回放</h1><p>重看走位、交战和攻防转折。</p></div>
+      <button class="outline-button" id="replay-exit" type="button">退出回放</button>
+    </header>
+    <div class="replay-stage" id="replay-stage" hidden>
+      <div class="replay-field">
+        <canvas id="replay-canvas" role="img" aria-label="回放战场，保留对局中的苍蓝视野"></canvas>
+        <div class="replay-slate"><b id="replay-title"></b><span id="replay-score"></span><strong id="replay-outcome"></strong></div>
+        <canvas id="replay-map" width="256" height="170" role="img" aria-label="回放战术地图"></canvas>
+      </div>
+      <div class="replay-transport">
+        <div class="replay-seek"><label for="replay-position">回放进度</label><span id="replay-clock"></span><input id="replay-position" type="range" min="0" step="1"></div>
+        <div class="replay-actions">
+          <button id="replay-back" class="outline-button" type="button">后退 5 秒</button>
+          <button id="replay-play" class="gold-button" type="button">播放</button>
+          <button id="replay-forward" class="outline-button" type="button">前进 5 秒</button>
+        </div>
+        <label class="replay-rate" for="replay-speed">速度 <select id="replay-speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+      </div>
+      <div class="replay-inspector"><span id="replay-vitals"></span><span id="replay-items"></span></div>
+      <div class="replay-events" id="replay-events" hidden>
+        <label for="replay-event">关键事件</label>
+        <select id="replay-event"></select>
+      </div>
+    </div>
+    <div class="replay-files">
+      <input type="file" id="replay-file" accept=".json,application/json" hidden>
+      <button class="outline-button" id="replay-open" type="button">打开回放文件</button>
+      <button class="outline-button" id="replay-save" type="button" disabled>下载回放</button>
+      <p id="replay-status" role="status"></p>
+    </div>
+  </section>
+</main>
+<footer id="footer"><span data-icon="crest"></span> 曜石峡谷 <span>原创网页 MOBA · 本地人机战</span></footer>
+<dialog id="dialog" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title"></h2><form method="dialog"><button class="square" type="submit" aria-label="关闭"><span data-icon="close"></span></button></form></div><div id="modal-content"></div></dialog>
+</body>
+</html>
